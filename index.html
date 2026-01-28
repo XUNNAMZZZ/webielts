@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Pro - Đăng nhập / Đăng ký</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-hero slide-in">
+      <div class="brand">
+        <span class="brand-mark">IP</span>
+        <div>
+          <p class="brand-title">IELTS Pro</p>
+          <p class="brand-subtitle">Luyện thi hiệu quả, cá nhân hóa theo mục tiêu.</p>
+        </div>
+      </div>
+      <h1>Chào mừng bạn đến với nền tảng luyện IELTS thông minh</h1>
+      <p>
+        Theo dõi tiến độ, làm bài thi thử, nhận phản hồi chi tiết và quản lý lớp học ngay trong một giao diện mượt mà.
+      </p>
+      <div class="hero-stats">
+        <div>
+          <h3>98%</h3>
+          <span>Học viên hài lòng</span>
+        </div>
+        <div>
+          <h3>4.9/5</h3>
+          <span>Đánh giá nền tảng</span>
+        </div>
+        <div>
+          <h3>300+</h3>
+          <span>Giáo viên đồng hành</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-card slide-in">
+      <div class="auth-toggle">
+        <button class="toggle-btn active" data-target="login">Đăng nhập</button>
+        <button class="toggle-btn" data-target="register">Đăng ký</button>
+      </div>
+
+      <form class="auth-form" id="login" aria-label="Form đăng nhập">
+        <h2>Đăng nhập tài khoản</h2>
+        <p>Truy cập nhanh vào lộ trình luyện thi của bạn.</p>
+        <label>
+          Email
+          <input type="email" placeholder="nhap@email.com" required />
+        </label>
+        <label>
+          Mật khẩu
+          <input type="password" placeholder="••••••••" required />
+        </label>
+        <div class="form-row">
+          <label class="checkbox">
+            <input type="checkbox" />
+            Ghi nhớ đăng nhập
+          </label>
+          <a href="#" class="link">Quên mật khẩu?</a>
+        </div>
+        <button type="submit" class="primary">Đăng nhập</button>
+        <span class="form-footnote">Chưa có tài khoản? Hãy chọn Đăng ký ở phía trên.</span>
+      </form>
+
+      <form class="auth-form hidden" id="register" aria-label="Form đăng ký">
+        <h2>Tạo tài khoản mới</h2>
+        <p>Bắt đầu hành trình luyện thi theo mục tiêu của bạn, sẵn sàng cho chấm điểm AI.</p>
+        <label>
+          Họ và tên
+          <input type="text" placeholder="Nguyễn Văn A" required />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="nhap@email.com" required />
+        </label>
+        <label>
+          Mật khẩu
+          <input type="password" placeholder="Tối thiểu 8 ký tự" required />
+        </label>
+        <label>
+          Bạn là
+          <select id="roleSelect">
+            <option value="student">Học sinh</option>
+            <option value="teacher">Giáo viên</option>
+          </select>
+        </label>
+        <label id="teacherSchool" class="hidden">
+          Vui lòng nhập tên trường/trung tâm bạn dạy (không bắt buộc)
+          <input type="text" placeholder="Ví dụ: IELTS Master Academy" />
+        </label>
+        <button type="submit" class="primary">Hoàn tất đăng ký</button>
+        <span class="form-footnote">Bằng cách đăng ký, bạn đồng ý với điều khoản sử dụng.</span>
+      </form>
+
+      <div class="auth-footer">
+        <p>Hoặc tiếp tục với</p>
+        <div class="social-row">
+          <button type="button" class="ghost">Google</button>
+          <button type="button" class="ghost">Facebook</button>
+          <button type="button" class="ghost">Apple</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
