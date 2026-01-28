@@ -189,7 +189,7 @@ select {
   padding: 12px 18px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 
 .primary {
@@ -201,9 +201,19 @@ select {
   background: var(--primary-dark);
 }
 
+.primary:active {
+  transform: translateY(1px) scale(0.98);
+}
+
 .secondary {
   background: var(--secondary);
   color: var(--primary);
+}
+
+.secondary:hover,
+.ghost:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
 }
 
 .ghost {
@@ -267,13 +277,32 @@ select {
 }
 
 .nav-links a {
+  position: relative;
   color: var(--muted);
   font-weight: 500;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
 }
 
 .nav-links a.active,
 .nav-links a:hover {
   color: var(--primary);
+}
+
+.nav-links a.active::after,
+.nav-links a:hover::after {
+  transform: scaleX(1);
 }
 
 .profile {
@@ -360,6 +389,7 @@ select {
   padding: 28px;
   border-radius: 24px;
   box-shadow: var(--shadow);
+  animation: rise 0.6s ease;
 }
 
 .hero-card ul {
@@ -409,6 +439,12 @@ select {
   flex-direction: column;
   gap: 12px;
   min-height: 160px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.12);
 }
 
 .card h3 {
@@ -435,6 +471,63 @@ select {
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-track {
+  flex: 1;
+  height: 8px;
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-value {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #6f8dff);
+  border-radius: 999px;
+  animation: load 1.2s ease forwards;
+  transform-origin: left;
+}
+
+.slide-in {
+  animation: slideIn 0.6s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes load {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
 @media (max-width: 900px) {

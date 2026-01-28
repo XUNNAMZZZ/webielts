@@ -16,7 +16,11 @@
       <a href="home.html">Trang chủ</a>
       <a href="student.html">Bài tập về nhà</a>
       <a href="student.html#practice">Tự luyện</a>
-      <a class="active" href="teacher.html">Trang giáo viên</a>
+      <a href="reading.html">Reading</a>
+      <a href="listening.html">Listening</a>
+      <a href="writing.html">Writing</a>
+      <a href="speaking.html">Speaking</a>
+      <a class="active" href="teacher.html" data-role="teacher">Trang giáo viên</a>
     </nav>
     <div class="profile">
       <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Avatar" />
@@ -28,15 +32,15 @@
   </header>
 
   <main class="page">
-    <section class="section-head">
+    <section class="section-head slide-in">
       <div>
         <h1>Bảng điều khiển giáo viên</h1>
-        <p>Quản lý lớp học, giao bài và theo dõi tiến độ học viên.</p>
+        <p>Quản lý lớp học, giao bài và theo dõi tiến độ học viên với gợi ý chấm điểm AI.</p>
       </div>
       <button class="primary">Tạo bài tập mới</button>
     </section>
 
-    <section class="grid">
+    <section class="grid slide-in">
       <article class="card">
         <h3>Tiến độ lớp học</h3>
         <p>12/18 học viên đã hoàn thành bài Reading tuần này.</p>
@@ -54,7 +58,7 @@
       </article>
     </section>
 
-    <section class="section-head">
+    <section class="section-head slide-in">
       <div>
         <h2>Lớp học của bạn</h2>
         <p>Danh sách lớp đang quản lý và thông tin cập nhật gần nhất.</p>
@@ -62,7 +66,7 @@
       <button class="secondary">Thêm lớp</button>
     </section>
 
-    <section class="grid">
+    <section class="grid slide-in">
       <article class="card">
         <h3>IELTS Mastery 6.5+</h3>
         <p>18 học viên · Lộ trình 8 tuần</p>
@@ -89,5 +93,7 @@
       </article>
     </section>
   </main>
+
+  <script src="assets/app.js"></script>
 </body>
 </html>
